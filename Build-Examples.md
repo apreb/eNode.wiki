@@ -1,16 +1,16 @@
 
 # Build examples
 
-## Single energy + temperature monitor
+## energy + temperature monitor
 
 TODO
 
-## Three Phase energy monitor
+## Three-phase energy monitor
 
 TODO
 
 
-## Single energy monitor with current detection
+## Single energy monitor with current detection (xTreme edition)
 
 Attention this is a frugal build with no isolation between the ESP8266 and the mains!
 

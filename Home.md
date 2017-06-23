@@ -10,8 +10,8 @@
 5. [Build Examples](#id5)
 
 
-
-## Hardware <a name="id1"></a>
+## Intro <a name="id1"></a>
+## Hardware <a name="id2"></a>
 
 ![Diagram](https://lh3.googleusercontent.com/e1DfGtuDOHP26ks97AbndyLBgnwTMQKkRq1iP9G3FVU9LVAItQy7oaT_N-G7u__ev1GwVheDQIT4FdfuTnYpeKXaBWdDkA-Hj8ABVrYQ7QMdZP-GNQVgKgIZV3G8cNY5jdXc4YkYQd31Ctxp7K26qBiDRz4ZabsLqoIqF-QRPAuusCwKpMDkOfXJpcTv5HSq1SGEhRiZfV27RDVZdenaQrf8q9VUYIf4BUmCWjhxIJC1U6ZtEUwBSjWuHwkXcHHz6rmBRi3fKQBbwzb-dS2X5vKwRFRTGck66H-jditREWfmHFMf6BCmInn1MypB31J1s-ZQw4ebJIZ6oqXXh0--bvhL2EViN4wZUSxpBGHI4pFWAHldrGt7cl5b3iP5ghdcrpyl_w1NgX3jell0uDbApxBli3oddDuJjr3MQ4tzG6eesagyHrXWTDTiqZRIb3pDDu4VGP2OkHRZExDRy51eAxpFR7kU23HwMWZw4Ci6SZus5xKCGuj209lCABqcidIjQKZ2Awd-2vVLVbmPZj4l4tqY5NSWbmggXl-4GVQazypX6jQOZ-DEINfM9rfzj-htv0cOkbhY2tOMi4pY2BtTZRiEv9_nZx-naJPWyDYqxS8sP8nqco0HUnkyBUIFP9x8XNTziEaPBNI6KZZIySMj9g4nM099wvj332Jgw2SMNg=w1369-h613-no)
 
@@ -29,7 +29,7 @@ Qty | Item | Function
 1| D1 relay shield|` Relay`
 
 
-## Software <a name="id2"></a>
+## Software <a name="id3"></a>
 
 - Load Arduino's `WebUpdater` example sketch to the ESP8266
 - Upload the appropriate firmware located on the `/bin` folder to the ESP8266
@@ -42,13 +42,13 @@ Qty | Item | Function
 - enjoy!
 
 
-## Measure Direction Hack <a name="id3"></a>
+## Measure Direction Hack <a name="id4"></a>
 
 
 ![Direction](https://lh3.googleusercontent.com/bDnxDsKDqKLr0RrPG9mjsz43-AwTaFXtem8P6sLaubTUMBFCqFzA2qbLSyFRBkfE1lpm-B_yfO1KOg8bip3QvsilcfuNZKQrv1A05WUBL3ZZ7pTIM5G8xV_U7HsDWctsdb0Ph3UXlRjXKX48Mu6Emg85j08_WMxs_-MBm6kjL0jn7AReFUqV69h1MfExsdXc1YDPbXQ1X44QIzVckTwr5ShhmmPgsMWnQtAUHXWMBzuPqgfx2JJhkOyI7tupyEZswmKe66Wpd-_9gKeCeJUVyPsxoaLmawRsV51lsHU87Ypja8jAlR0uLiJ4DxgrqmhYXRRJG3PmMoCnp1IkkS3Vj9sQ4EQ6fAlAJKdHfnoUT3oyIa3dCz1104HFHxoalCrLaW-04KPhOgbtDYrwDYY848m2cse3DE88HIWFAdCvU91GKCM6FlIEEw_XkkcRYqL4hOyzTN24kEtPOwvjc3VzxGS2mtOP2bZVkMSTbEp_yH5InN7x9HzWxkCpplFer7pGM2E8haUODKXA84Em3UG1EG8cf5pvKzJI5yjLo1jPmgRu3hbV1U_2ULCq9Gjzeohl_WVbrN1WXG-i2oQhEn8vqX6uPBcCeU-Akh-6KgVejNSHa8-O-T6p=w800-h402-no)
 
 
-## Build examples <a name="id4"></a>
+## Build examples <a name="id5"></a>
 
 
 ### Solar water heating monitoring setup

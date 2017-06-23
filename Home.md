@@ -2,7 +2,7 @@
 
 
 
-**Índice**   
+**Table of Contents**   
 1. [Intro](#id1)
 2. [Hardware](#id2)
 3. [Software](#id3)
@@ -33,7 +33,7 @@ Qty | Item | Function
 
 - Load Arduino's `WebUpdater` example sketch to the ESP8266
 - Upload the appropriate firmware located on the `/bin` folder to the ESP8266
-- Access eNode at `SSID:APRENODE / PASSWORD:12345678`
+- Access eNode at `SSID:APRENODE / PASSWORD:12345678` / `http://1.1.1.1`
 - Configure `local WiFi settings`, `enode name` and reboot
 - Navigate to `http://<eNode name>.local` or `http://<eNode IP address>`
 - make sure all temperatures sensors are correctly mapped on the sensor positions

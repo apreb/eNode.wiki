@@ -1,16 +1,32 @@
 
 # Build examples
 
-## energy + temperature monitor
+
+### Temperature Sensors for Solar Water Monitoring
+
+![](https://lh3.googleusercontent.com/-SgwdJnNV8gEszRJ2XQXt1_zbfe2LATf3dAkudkhD5CsMw7ReKVyGOS4KnB2A-Q3hooDdvI81c26Qu4A-IyGfeCq1OzpylUfeg5JTn2a-jk2Pt4rVaDsqVe4abzZ4M--WeUo7Q=w1634-h953-no)
+
+Onsite with added pump energy monitoring, working with the mighty ESP01
+
+![](https://lh3.googleusercontent.com/tFdkEL8ua9Wu-ubJ4VFyz7GXtDTRZISQmi7aNZxGzFM9dd4C9nc-lPJ7kovtw_w76qnt8mhJZDld6FUdZHhbYR3bouUoOmFnFZkJbu6Rh54rfo9W-EXe-QJ2BJDxecN_b1-HZA=w1328-h984-no)
+
+
+
+
+
+
+
+
+### energy + temperature monitor
 
 TODO
 
-## Three-phase energy monitor
+### Three-phase energy monitor
 
 TODO
 
 
-## Single energy monitor with current detection (xTreme edition)
+### Single energy monitor with current detection (xTreme edition)
 
 Attention this is a frugal build with no isolation between the ESP8266 and the mains!
 

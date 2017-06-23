@@ -39,6 +39,7 @@ Qty | Item | Function
 - make sure all temperatures sensors are correctly mapped on the sensor positions
 - make sure to indicate the correct number of energy sensors
 - check direction if you have a hacked PZEM
+- Configure `MQTT broker` and/or `Emoncms` account
 - enjoy!
 
 

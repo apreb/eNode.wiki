@@ -4,9 +4,6 @@
 
 ### Solar water heating monitoring setup
 
-![](https://lh3.googleusercontent.com/-SgwdJnNV8gEszRJ2XQXt1_zbfe2LATf3dAkudkhD5CsMw7ReKVyGOS4KnB2A-Q3hooDdvI81c26Qu4A-IyGfeCq1OzpylUfeg5JTn2a-jk2Pt4rVaDsqVe4abzZ4M--WeUo7Q=w1634-h953-no)
-
-Onsite with added pump energy monitoring, working with the mighty ESP01
 
 ![](https://lh3.googleusercontent.com/tFdkEL8ua9Wu-ubJ4VFyz7GXtDTRZISQmi7aNZxGzFM9dd4C9nc-lPJ7kovtw_w76qnt8mhJZDld6FUdZHhbYR3bouUoOmFnFZkJbu6Rh54rfo9W-EXe-QJ2BJDxecN_b1-HZA=w1328-h984-no)
 
@@ -19,7 +16,7 @@ Onsite with added pump energy monitoring, working with the mighty ESP01
 
 ![](https://lh3.googleusercontent.com/4TNofhn6XgbDWfB5Vy3fTMXBU3eEpPv2qGJiVXg1k4DyR8OhXb2wOtKr4gcQeAQeleT3dPNV570MK0fLHa-kvDiBpPCPHQ1jlnRBKeh3T-RfHlDuuAf3nAbqd7GbyfxLXktaCLOHvIaoJIxw0o1gRKzi8zrWWMfRKDp_w5OOR9E_Ef1yowT-bYkWTb8O1x2bqKBu7daBMgCKWSajoPW56bwUEElp0Pimn__CEJhloVevcrBVTbUvX2vT5eRQLaEzuvTROKQfC6l61Kbq5vJt9II_r3Fm93tIobBpjRM8qxEeMqzAtfvg7BwKWEmJrDm3m5KdPq6NxQMzqH7BsAbtotoalLiwUjF1K2GAqCDm480BRhQUqan4z-B6decHaWXQLtsFMyFh5-eusepbKKfI7bKsgj5StnvsV3N3nvQS2O0fgSi8zK3108sZEY-twaVZniZYedR79ZL3voSYmo_MW7FJ7h5RFXyswgGEgAr8bX2Xfi-I6wjTi4eQnswHMQaJ-rYFSrjEyni7zLfDID_Bv5G13PR63rlV0t8DUF-xwj4hSQzlnqvXMJnbflh2sbKkCSjsmZPPJIzkCHcxf2WURH2OeTVeaXtm7Btp2DsukpKweB2CTfTkaB4N_6oAwnWrqPrfVzG6a5Z6qtISHKcLM-J4iT7XSjnvOaEihi87dA=w648-h398-no)
 
-### Single energy monitor with current detection (Xtreme edition)
+### Single energy monitor with current direction detection (Xtreme edition)
 
 Attention this is a frugal build with no isolation between the ESP8266 and the mains!
 

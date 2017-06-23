@@ -2,7 +2,7 @@
 # Build examples
 
 
-### Temperature Sensors for Solar Water Monitoring
+### Solar water heating monitoring setup
 
 ![](https://lh3.googleusercontent.com/-SgwdJnNV8gEszRJ2XQXt1_zbfe2LATf3dAkudkhD5CsMw7ReKVyGOS4KnB2A-Q3hooDdvI81c26Qu4A-IyGfeCq1OzpylUfeg5JTn2a-jk2Pt4rVaDsqVe4abzZ4M--WeUo7Q=w1634-h953-no)
 
@@ -13,20 +13,13 @@ Onsite with added pump energy monitoring, working with the mighty ESP01
 
 
 
+### Single phase three point energy monitor
 
+![](https://lh3.googleusercontent.com/hwk8c59ZnSoOkoYCt2kpFXbFtyeNq9CJWAeHpENnaOidRB_qD6FicP9shYmcoSvlA14orPNW9HA5uVcZRVWrD-TrUn2ub7e-45HXHXCXnRNw4FKwiwlHSoaopll0_y_YUNIMy7P4YQtg1CzC91xdW5oSk0HMA5KUoO2Jr0c5NdE65yOs2irEMVodlj0nd6vZHo-dq5yA0KjGkbc7XCUcUtq08AC3AOZ686kLHWi5bsRVGZw_2bkNlYui7AQIb8ZdY3ktE28txnqUi18WB-sCTregxuZhd_dWiOc52MQWV4yCrDsN8GgVAFaAI8UCSH_UVrrLtx-bN80yIlDHV3dmLwt8FtI6xJaby27ltuq6XpSOFKxd1cZwsKXUhVFHuGMR4juDq2GcV_bdbkxw1UQP2G6yvK7RyaVC4X77sCWa7HOPXFzJ8ip0naA4qk4bhEoy3cE6Vdgtbo4FTlyp8a-fJs4m3vlL8X8rrnHkWFxqUknxj2tiROsO2UyxL26TI9hxswhHzU1Mq38rO1ZbAQfODCUphMx4-BfrWa3CVjdGf5b42WsPeHdNl_SynGwS9TwPB2KdEa5mxbtcGsYTgdEoP5vLcl_lKR0RJjtWINLuGfnhx6AzaiGcAwWgW7dO4XZgxgUWz8ZNbVHkJ_vyx5H5m0j0nrsR0_IXMmkzDAYjLw=w690-h398-no)
 
+![](https://lh3.googleusercontent.com/4TNofhn6XgbDWfB5Vy3fTMXBU3eEpPv2qGJiVXg1k4DyR8OhXb2wOtKr4gcQeAQeleT3dPNV570MK0fLHa-kvDiBpPCPHQ1jlnRBKeh3T-RfHlDuuAf3nAbqd7GbyfxLXktaCLOHvIaoJIxw0o1gRKzi8zrWWMfRKDp_w5OOR9E_Ef1yowT-bYkWTb8O1x2bqKBu7daBMgCKWSajoPW56bwUEElp0Pimn__CEJhloVevcrBVTbUvX2vT5eRQLaEzuvTROKQfC6l61Kbq5vJt9II_r3Fm93tIobBpjRM8qxEeMqzAtfvg7BwKWEmJrDm3m5KdPq6NxQMzqH7BsAbtotoalLiwUjF1K2GAqCDm480BRhQUqan4z-B6decHaWXQLtsFMyFh5-eusepbKKfI7bKsgj5StnvsV3N3nvQS2O0fgSi8zK3108sZEY-twaVZniZYedR79ZL3voSYmo_MW7FJ7h5RFXyswgGEgAr8bX2Xfi-I6wjTi4eQnswHMQaJ-rYFSrjEyni7zLfDID_Bv5G13PR63rlV0t8DUF-xwj4hSQzlnqvXMJnbflh2sbKkCSjsmZPPJIzkCHcxf2WURH2OeTVeaXtm7Btp2DsukpKweB2CTfTkaB4N_6oAwnWrqPrfVzG6a5Z6qtISHKcLM-J4iT7XSjnvOaEihi87dA=w648-h398-no)
 
-
-### energy + temperature monitor
-
-TODO
-
-### Three-phase energy monitor
-
-TODO
-
-
-### Single energy monitor with current detection (xTreme edition)
+### Single energy monitor with current detection (Xtreme edition)
 
 Attention this is a frugal build with no isolation between the ESP8266 and the mains!
 

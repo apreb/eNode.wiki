@@ -49,6 +49,16 @@ Qty | Item | Function
 
 ## Build examples <a name="id5"></a>
 
+### Single Energy meter with energy direction
+
+![](https://lh3.googleusercontent.com/t_lJk8sFl6WCDkOMBR7WTYq_2A1HeqsB402nTktZZ25ym4n2HCLma1XnK1kPEWvDPdj3-2xokB5sKzldN9zamdBjpd7MWlK9yUpPRIdllz3I1QgpB9OkwrkeLhRiJK2djC0ciA=w1410-h673-no)
+
+![](https://lh3.googleusercontent.com/WklSgATVuYcM-uWvbv1qg55E02CUx65vQSYuu0rdVQBsc_ANtl6Y6VnednGCHvuDDJgTBmnBIoNl83vk3QXxfgnidPhTsvpPO1Nfrsi9RKvS4Sm8AGlZYS1ETrLe2WTAgLPpQQ=w1410-h737-no)
+
+
+![](https://lh3.googleusercontent.com/sQ2G_MfHBDJgZtr_T6JmCbHzPJ0tjJ65jIqNFqcfjtzA-GOI7atpoX9LF5F_NyfGG5sIVLVW3Nkw8zpwZKXFduHe-lHJWSzEFdfq6-6qOtMNwXWco8yAiiEJuRivfRRX5k9SPA=w880-h282-no)
+
+`by RJSC/APR`
 
 ### Solar water heating monitoring setup
 

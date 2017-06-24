@@ -11,6 +11,36 @@
 
 
 ## Intro <a name="id1"></a>
+
+
+**eNode** is a device based on ESP8266 and PZEM-004 that measures energy and/or temperature and delivers data to a MQTT broker and/or Emoncms. eNode is modular meaning you can start with a simple energy module a go up to a true 3-phase energy monitoring system, along with temperature detecton of up to 10 digital temperature sensors. Data is delivered through WiFi and configuration is done in it's own web page.
+
+
+**Energy meter:**
+  - Based on cheap Peacefair PZEM-004
+  - Very accurate readings 
+  - Energy direction possible with chip hack on first PZEM-004
+  - up to 3 independent PZEM-004 per device
+  - Volt, Ampere, RealPower
+
+**Temperature meter:**
+  - Based on cheap 1-wire DS18B20
+  - up to 10 DSB20 digital 1-wire temperature sensors
+  - Device addresses managed on the setup page
+
+**Relay:**
+  - MQTT controlled relay
+
+**ESP8266**:
+  - Easily configurable from web page
+  - Delivers JSON formatted data to local/remote MQTT broker
+  - Delivers data to local/remote Emoncms server
+  - change refresh rate on demand
+
+
+
+
+
 ## Hardware <a name="id2"></a>
 
 ![Diagram](https://lh3.googleusercontent.com/e1DfGtuDOHP26ks97AbndyLBgnwTMQKkRq1iP9G3FVU9LVAItQy7oaT_N-G7u__ev1GwVheDQIT4FdfuTnYpeKXaBWdDkA-Hj8ABVrYQ7QMdZP-GNQVgKgIZV3G8cNY5jdXc4YkYQd31Ctxp7K26qBiDRz4ZabsLqoIqF-QRPAuusCwKpMDkOfXJpcTv5HSq1SGEhRiZfV27RDVZdenaQrf8q9VUYIf4BUmCWjhxIJC1U6ZtEUwBSjWuHwkXcHHz6rmBRi3fKQBbwzb-dS2X5vKwRFRTGck66H-jditREWfmHFMf6BCmInn1MypB31J1s-ZQw4ebJIZ6oqXXh0--bvhL2EViN4wZUSxpBGHI4pFWAHldrGt7cl5b3iP5ghdcrpyl_w1NgX3jell0uDbApxBli3oddDuJjr3MQ4tzG6eesagyHrXWTDTiqZRIb3pDDu4VGP2OkHRZExDRy51eAxpFR7kU23HwMWZw4Ci6SZus5xKCGuj209lCABqcidIjQKZ2Awd-2vVLVbmPZj4l4tqY5NSWbmggXl-4GVQazypX6jQOZ-DEINfM9rfzj-htv0cOkbhY2tOMi4pY2BtTZRiEv9_nZx-naJPWyDYqxS8sP8nqco0HUnkyBUIFP9x8XNTziEaPBNI6KZZIySMj9g4nM099wvj332Jgw2SMNg=w1369-h613-no)
